@@ -1,0 +1,24 @@
+.footer{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 4px;
+}
+.footerIcon{
+    display: flex;
+    margin: 40px 0;
+    gap: 20px;
+}
+.footerIcon img{
+    width: 30px;
+    cursor: pointer;
+}
+.copyrighttext{
+    color: gray;
+    font-size: 14px;
+}
+
+@media (max-width:800px){
+    .footerIcon img{
+        width: 25px;
+    }
+}
